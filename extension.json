@@ -1,0 +1,20 @@
+{
+  "id": "sevendays",
+  "name": "7 Days to Die",
+  "version": "1.0.0",
+  "author": "Zrzur",
+  "license": "PolyForm-Perimeter-1.0.0",
+  "icon": "art/icon.png",
+  "description": "Everything a 7 Days to Die server needs in one place: every setting as a form, players, bans and admins, saved games with a way back, new random worlds, mods, and restarts that stay clear of the blood moon.",
+  "provider": "SevenDays\\SevenDaysProvider",
+  "autoload": { "SevenDays\\": "php/" },
+  "requires": { "panel": "^2.0", "php": "^8.3", "sdk": "^2.0" },
+  "ui": {
+    "entry": "dist/client.js",
+    "mode": "native",
+    "prefix": "sevend",
+    "screens": [
+      { "id": "main", "area": "server", "path": "sevendays", "permission": ["ext.sevendays.view"], "nav": { "label": "7 Days to Die", "icon": "moon", "order": 50 }, "when": { "runtime": true } }
+    ]
+  }
+}
