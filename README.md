@@ -3,7 +3,7 @@
 Everything a 7 Days to Die server needs, on one page: every setting as a form, players, bans and administrators, saved games with a way back, new random
 worlds, mods, and restarts that stay clear of the blood moon.
 
-Made by [Zrzur](https://zrzur.com), part of [Byteprint](https://github.com/byteprinthq): extensions and a new look for Pterodactyl v2.
+Made by [Zrzur](https://zrzur.com), part of [Bloxent](https://github.com/bloxent): extensions and a new look for Pterodactyl v2.
 
 ![The overview of a 7 Days to Die server: players, day and time in the game, the next blood moon and what needs attention](art/page.webp)
 
@@ -88,13 +88,13 @@ Fixed times with a warning and a copy of the world. A restart that would fall in
 
 ## Install
 
-    byp install https://github.com/byteprinthq/sevendays
+    blx install https://github.com/bloxent/sevendays
 
-You need Pterodactyl v2 and [byp](https://github.com/byteprinthq/byteprint). Without byp: take the `.byp` file from the newest release, rename it to
+You need Pterodactyl v2 and [blx](https://github.com/bloxent/bloxent). Without blx: take the `.blx` file from the newest release, rename it to
 `.pteroext` and upload it under Admin, Extensions. The queue worker and the scheduler of the panel have to run, as the panel itself needs them.
 
 Seven languages: English, Arabic, German, French, Spanish, Russian, Chinese. The panel takes the word in its menu from the package, so that one stays
-English unless the extension [Languages](https://github.com/byteprinthq/languages) is installed.
+English unless the extension [Languages](https://github.com/bloxent/languages) is installed.
 
 The page shows itself where the start command names the program or `serverconfig.xml`, where the egg is named after the game, or where the egg carries the
 number of the program at Steam (294420). If yours is none of these, name your eggs in the settings of the extension.
@@ -184,7 +184,7 @@ Also not tried: real players, crossplay, the Windows program, very large worlds,
 
 ## Remove it
 
-    byp remove sevendays
+    blx remove sevendays
 
 Removing it clears its tables in the panel's database: planned restarts and the list of past work. If you switched it off first, they stay, for the next time
 you install it.
@@ -194,11 +194,11 @@ switched off or deleted. Delete it when you no longer need them.
 
 ## Tests
 
-    bash tests/run.sh byteprint-sevend        words, units, then every route on a real panel and node with a pretended game
+    bash tests/run.sh <panel>        words, units, then every route on a real panel and node with a pretended game
 
 ## Made by Zrzur
 
-This is part of [Byteprint](https://github.com/byteprinthq), a volunteer project by [Zrzur](https://zrzur.com/), the open-source group chat for friends and communities.
+This is part of [Bloxent](https://github.com/bloxent), a volunteer project by [Zrzur](https://zrzur.com/), the open-source group chat for friends and communities.
 Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zrzur).
 
 ## Licence
@@ -212,3 +212,5 @@ Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zr
 - Parts that came from others keep their own licence. They are named in the file.
 
 The source is open to read; it is not "open source" in the sense of the Open Source Initiative, because of the third point.
+
+The line "Bloxent by Zrzur" has to stay visible. Where it is removed or hidden, the extensions of Bloxent stop until it is back. The panel, its servers and its files are not touched, and nothing is sent to us. Other changes to the code are allowed as the license says.
