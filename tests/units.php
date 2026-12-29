@@ -165,5 +165,9 @@ foreach (['::' => 0, '::1' => 0, '::127.0.0.1' => 0, '::ffff:10.0.0.1' => 0, '64
     $is("public $address", $want, (int) Outside::isPublic($address));
 }
 
+// The queue of a panel may take 128 MB, and with many extensions it holds 80 before it begins.
+exec(PHP_BINARY.' -d memory_limit=128M '.__DIR__.'/memory.php '.escapeshellarg(dirname((string) (new ReflectionClass(\SevenDays\Entries::class))->getFileName())).' 2>&1', $memory, $ended);
+$is('a large zip in a queue that is nearly full: '.implode(' ', $memory), 0, $ended);
+
 echo $wrong ? "$asked asked, $wrong wrong\n" : "$asked asked, 0 wrong\n";
 exit($wrong ? 1 : 0);
